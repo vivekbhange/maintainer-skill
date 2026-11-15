@@ -139,6 +139,12 @@ Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). Ru
 python -m unittest discover -s tests -v
 ```
 
+## Author
+
+Built by [Vivek Bhange](https://vivekbhange.tech), Full-Stack AI Engineer.
+See this project on my portfolio: https://vivekbhange.tech/projects/maintainer-skill/
+More open-source skill packs: https://vivekbhange.tech/projects/
+
 ## License
 
 MIT © 2026 Vivek Bhange. See [LICENSE](LICENSE).
