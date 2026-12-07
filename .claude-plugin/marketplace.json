@@ -9,7 +9,7 @@
       "description": "Eight skills and three agents that triage issues, find duplicates, write release notes and changelogs, welcome first-time contributors, check dependency licenses, generate community files, and score repo health. Nothing is posted to GitHub until you confirm.",
       "source": "./",
       "category": "development",
-      "homepage": "https://github.com/vivekbhange-hub/maintainer-skill"
+      "homepage": "https://github.com/vivekbhange/maintainer-skill"
     }
   ]
 }

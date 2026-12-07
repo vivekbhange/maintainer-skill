@@ -26,7 +26,7 @@ tests/                 unittest suite (stdlib only)
 ## Development
 
 ```
-git clone https://github.com/vivekbhange-hub/maintainer-skill
+git clone https://github.com/vivekbhange/maintainer-skill
 cd maintainer-skill
 python -m unittest discover -s tests -v
 ```

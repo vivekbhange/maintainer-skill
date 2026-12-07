@@ -20,5 +20,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Agents: `triage-captain`, `release-manager`, `newcomer-buddy`.
 - Helper scripts `dupes.py`, `changelog.py`, `license_compat.py`, `health.py` with unit tests.
 
-[Unreleased]: https://github.com/vivekbhange-hub/maintainer-skill/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/vivekbhange-hub/maintainer-skill/releases/tag/v1.0.0
+[Unreleased]: https://github.com/vivekbhange/maintainer-skill/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/vivekbhange/maintainer-skill/releases/tag/v1.0.0

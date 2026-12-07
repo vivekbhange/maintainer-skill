@@ -47,7 +47,7 @@ Everything that would change GitHub (labels, comments, reviews, tags, releases) 
 In Claude Code:
 
 ```
-/plugin marketplace add vivekbhange-hub/maintainer-skill
+/plugin marketplace add vivekbhange/maintainer-skill
 /plugin install maintainer-skill@maintainer-skill
 ```
 
